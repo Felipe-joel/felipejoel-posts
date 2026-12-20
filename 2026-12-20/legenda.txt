@@ -1,0 +1,15 @@
+Você ainda escreve uma consulta para cada caso? O CASE WHEN resolve em uma só. 👇
+
+5 jeitos de usar CASE WHEN no SQL:
+1️⃣ Classificar valores em faixas (Alto, Médio, Baixo)
+2️⃣ Contar vários status numa única consulta
+3️⃣ ORDER BY na ordem que você definir
+4️⃣ Vários reajustes em um único UPDATE
+5️⃣ Evitar erro de divisão por zero
+
+Funciona no SQL Server, MySQL, PostgreSQL e SQLite.
+
+💾 Salve para consultar depois e siga @felipejoel.dev para mais dicas práticas.
+💬 Qual desses você já usava? Conta nos comentários!
+
+#sql #sqlserver #bancodedados #programacao #dicasdeprogramacao #desenvolvedor #dev #tecnologia #dba #aprendaprogramar

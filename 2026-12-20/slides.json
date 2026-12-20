@@ -1,0 +1,33 @@
+{
+  "tag": "SQL",
+  "slides": [
+    {"tipo": "capa",
+     "titulo": "5 jeitos de usar CASE WHEN no SQL",
+     "subtitulo": "Menos consultas, menos código repetido. Vale para SQL Server, MySQL, PostgreSQL e SQLite."},
+
+    {"titulo": "1. Classificar valores em faixas",
+     "texto": "Crie uma coluna calculada direto no `SELECT`. O `CASE` para no primeiro `WHEN` verdadeiro, então a ordem importa.",
+     "linguagem": "sql",
+     "codigo": "SELECT nome, valor,\n  CASE\n    WHEN valor >= 1000 THEN 'Alto'\n    WHEN valor >= 500  THEN 'Médio'\n    ELSE 'Baixo'\n  END AS faixa\nFROM pedidos;"},
+
+    {"titulo": "2. Contar por status numa consulta só",
+     "texto": "Em vez de uma consulta para cada status, some 1 quando a condição bate:",
+     "linguagem": "sql",
+     "codigo": "SELECT\n  SUM(CASE WHEN status = 'PAGO'\n      THEN 1 ELSE 0 END) AS pagos,\n  SUM(CASE WHEN status = 'ABERTO'\n      THEN 1 ELSE 0 END) AS abertos\nFROM pedidos;"},
+
+    {"titulo": "3. ORDER BY na ordem que você quiser",
+     "texto": "Em ordem alfabética, \"Média\" ficaria depois de \"Baixa\". Defina a sua ordem:",
+     "linguagem": "sql",
+     "codigo": "SELECT titulo, prioridade\nFROM chamados\nORDER BY CASE prioridade\n           WHEN 'Alta'  THEN 1\n           WHEN 'Média' THEN 2\n           ELSE 3\n         END;"},
+
+    {"titulo": "4. Vários reajustes em um UPDATE",
+     "texto": "Um único `UPDATE` com regras diferentes por categoria. Rode antes como `SELECT` para conferir!",
+     "linguagem": "sql",
+     "codigo": "UPDATE produtos\nSET preco = CASE\n  WHEN categoria = 'A' THEN preco * 1.10\n  WHEN categoria = 'B' THEN preco * 1.05\n  ELSE preco\nEND;"},
+
+    {"titulo": "5. Evitar divisão por zero",
+     "texto": "No SQL Server, dividir por zero gera erro e derruba a consulta. Trate antes:",
+     "linguagem": "sql",
+     "codigo": "SELECT vendedor, total, qtd,\n  CASE WHEN qtd = 0 THEN 0\n       ELSE total / qtd\n  END AS ticket_medio\nFROM vendas;"}
+  ]
+}
