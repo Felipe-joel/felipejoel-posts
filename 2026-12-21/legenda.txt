@@ -1,0 +1,19 @@
+Você ainda usa o mouse para tudo no VS Code? 🖱️➡️⌨️
+
+7 atalhos que funcionam no Windows sem configurar nada:
+
+1️⃣ Ctrl+P — abre qualquer arquivo pelo nome
+2️⃣ Ctrl+Shift+P — Paleta de Comandos (acha qualquer função do editor)
+3️⃣ Alt+↑ / Alt+↓ — move a linha para cima ou para baixo
+4️⃣ Shift+Alt+↓ — duplica a linha
+5️⃣ Ctrl+/ — comenta e descomenta
+6️⃣ Ctrl+D — seleciona a próxima ocorrência e edita várias de uma vez
+7️⃣ F2 — renomeia variável/função em todo o projeto
+
+Comece por 2 ou 3 deles hoje e em uma semana vira automático.
+
+💾 Salve para consultar depois
+👉 Siga @felipejoel.dev para mais dicas práticas de tecnologia
+💬 Qual atalho você mais usa? Conta aqui nos comentários!
+
+#vscode #visualstudiocode #atalhos #produtividade #programacao #desenvolvedor #dicasdeprogramacao #devbrasil #tecnologia #programador

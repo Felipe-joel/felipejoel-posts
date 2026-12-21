@@ -1,0 +1,24 @@
+{
+  "tag": "VS CODE",
+  "slides": [
+    {"tipo": "capa",
+     "titulo": "7 atalhos do VS Code para usar todo dia",
+     "subtitulo": "Menos mouse, mais código. Todos funcionam no Windows sem configurar nada."},
+
+    {"titulo": "1 e 2. Ache qualquer coisa",
+     "texto": "- `Ctrl+P`: abre qualquer arquivo do projeto digitando parte do nome.\n- `Ctrl+Shift+P`: abre a Paleta de Comandos. Esqueceu um atalho? Procure o comando pelo nome."},
+
+    {"titulo": "3, 4 e 5. Mexa em linhas",
+     "texto": "Com o cursor na linha (ou várias linhas selecionadas):\n- `Alt+↑` / `Alt+↓`: move a linha para cima ou para baixo.\n- `Shift+Alt+↓`: duplica a linha abaixo.\n- `Ctrl+/`: comenta ou descomenta."},
+
+    {"titulo": "6. Edite várias ocorrências",
+     "texto": "Selecione uma palavra e aperte `Ctrl+D`: a próxima ocorrência entra na seleção, com um cursor nela. Digite e todas mudam juntas.",
+     "linguagem": "js",
+     "codigo": "let total = 0;\ntotal += 10;\nconsole.log(total);",
+     "rodape_texto": "Cursor em \"total\" + 3x Ctrl+D: as 3 ocorrências ficam selecionadas."},
+
+    {"titulo": "7. Renomeie sem quebrar nada",
+     "texto": "Cursor no nome de uma variável, função ou classe e aperte `F2`. O VS Code renomeia todas as referências, em todos os arquivos.\n- Melhor que buscar e substituir: só troca o símbolo certo.",
+     "rodape_texto": "Nativo em JS/TS; em C#, Python e outras, vem com a extensão da linguagem."}
+  ]
+}
