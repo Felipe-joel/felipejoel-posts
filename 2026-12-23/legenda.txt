@@ -1,0 +1,15 @@
+Ainda cria lista vazia e faz append dentro do for? Dá para fazer em 1 linha. 🐍
+
+List comprehension na prática:
+
+1️⃣ Básico: [n.upper() for n in nomes]
+2️⃣ Filtrar: [n for n in numeros if n % 2 == 0]
+3️⃣ Transformar: ["ok" if n >= 7 else "recup" for n in notas]
+4️⃣ Dict e set: {n: len(n) for n in nomes} e {x for x in ...}
+⚠️ Quando não usar: lógica complexa ou laço só para efeito (print, salvar arquivo) — aí o for normal é mais legível.
+
+💾 Salve para consultar depois
+👉 Siga @felipejoel.dev para mais dicas práticas de tecnologia
+💬 Você já usa list comprehension no dia a dia? Conta aqui!
+
+#python #listcomprehension #programacao #dicasdeprogramacao #desenvolvedor #devbrasil #programador #codigolimpo #aprendapython #tecnologia
