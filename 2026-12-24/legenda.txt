@@ -1,0 +1,15 @@
+Ainda conta colunas para usar o PROCV? O PROCX resolve isso. 📊
+
+PROCX na prática (Excel 365 e 2021+):
+
+1️⃣ Sintaxe simples: =PROCX(F2;A:A;C:C), sem número de coluna e com correspondência exata por padrão
+2️⃣ Busca para a esquerda: =PROCX(F2;B:B;A:A)
+3️⃣ Sem SEERRO: =PROCX(F2;A:A;C:C;"Não achou")
+4️⃣ Último registro: =PROCX(F2;A:A;B:B;"-";0;-1)
+5️⃣ Várias colunas de uma vez: =PROCX(F2;A:A;B:C)
+
+💾 Salve para consultar depois
+👉 Siga @felipejoel.dev para mais dicas práticas de tecnologia
+💬 Você ainda usa PROCV ou já migrou para o PROCX? Conta aqui!
+
+#excel #procx #procv #planilhas #dicasdeexcel #exceldicas #produtividade #microsoftexcel #tecnologia #trabalho

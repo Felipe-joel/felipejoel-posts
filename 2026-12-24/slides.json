@@ -1,0 +1,35 @@
+{
+  "tag": "EXCEL",
+  "slides": [
+    {"tipo": "capa",
+     "titulo": "PROCV? Tá na hora de aposentar",
+     "subtitulo": "O PROCX faz tudo que o PROCV faz e ainda resolve as dores dele."},
+
+    {"titulo": "1. Sintaxe mais simples",
+     "texto": "Tabela: código em A, produto em B, preço em C. No PROCX você diz o que procurar, onde procurar e o que devolver. Sem número de coluna e sem `FALSO`: o padrão já é a correspondência exata.",
+     "linguagem": "texto",
+     "codigo": "PROCV:\n=PROCV(F2;A:C;3;FALSO)\n\nPROCX:\n=PROCX(F2;A:A;C:C)"},
+
+    {"titulo": "2. Busca para a esquerda",
+     "texto": "O PROCV só devolve colunas à direita da coluna pesquisada. No PROCX a coluna de retorno pode ficar em qualquer lugar.",
+     "linguagem": "texto",
+     "codigo": "Achar o código (A) pelo nome (B):\n=PROCX(F2;B:B;A:A)",
+     "rodape_texto": "Inserir colunas no meio também não quebra a fórmula."},
+
+    {"titulo": "3. Adeus SEERRO",
+     "texto": "O 4º argumento do PROCX já define o que mostrar quando o valor não for encontrado.",
+     "linguagem": "texto",
+     "codigo": "Antes:\n=SEERRO(PROCV(F2;A:C;3;FALSO);\"Não achou\")\n\nAgora:\n=PROCX(F2;A:A;C:C;\"Não achou\")"},
+
+    {"titulo": "4. Pegue o último registro",
+     "texto": "Com `-1` no 6º argumento (modo de pesquisa), o PROCX procura de baixo para cima. Ótimo para achar a última compra de um cliente.",
+     "linguagem": "texto",
+     "codigo": "Cliente em A, data da compra em B:\n=PROCX(F2;A:A;B:B;\"-\";0;-1)",
+     "rodape_texto": "0 = correspondência exata; -1 = do último para o primeiro."},
+
+    {"titulo": "5. Várias colunas de uma vez",
+     "texto": "Passe mais de uma coluna no retorno e o resultado se espalha para as células ao lado.\n- Disponível no Excel 365 e no 2021 ou mais novo.\n- No 2019 ou anterior, continue com PROCV.",
+     "linguagem": "texto",
+     "codigo": "Produto e preço juntos:\n=PROCX(F2;A:A;B:C)"}
+  ]
+}
